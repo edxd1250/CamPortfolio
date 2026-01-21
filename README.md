@@ -1,4 +1,4 @@
-# Cameron Nelson Swim Coach Portfolio
+#Swim Coach Portfolio
 
 A calm, parent-focused swim coaching website built with Next.js (App Router), TypeScript, and Tailwind CSS. The site emphasizes technique-first training, clear communication, and a clean, editorial layout across Home, About, Programs, and Contact pages.
 
